@@ -1,0 +1,17 @@
+{
+  "name": "motion-studio",
+  "version": "1.0.0",
+  "author": "yyx",
+  "brand": "Motion Studio",
+  "category": "Motion Graphics / Code Video",
+  "description": "Make code-rendered motion videos and narrated explainers up to 20 minutes, with MP4 and editable source. Confirm requirements and style frames before production. Preserve the 43-style library, deterministic render(t), beat tools, built-in synthesis and Tone.js; add independent music/SFX sources, Gemini/MiniMax TTS using user-supplied scripts, recording timestamps, voice-first mixing, persistent chapter builds and technical acceptance separate from human review.",
+  "compat": [
+    "antigravity",
+    "claude-code",
+    "claude-ai",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "opencode"
+  ]
+}
